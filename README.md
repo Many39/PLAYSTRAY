@@ -5,7 +5,7 @@
 <p align="center"><strong>Browser Game Launcher</strong><br><em>Get lost in games. Find your favorites.</em></p>
 
 <p align="center">
-  <a href="https://github.com/Many39/PLAYSTRAY/releases"><img alt="Descargas" src="https://img.shields.io/badge/Descargas-GitHub_Releases-6559e8?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Many39/PLAYSTRAY/releases/download/v0.4.12/PLAYSTRAY_0.4.12_Portable.zip"><img alt="Descargar PLAYSTRAY v0.4.12" src="https://img.shields.io/badge/Descargar-PLAYSTRAY_v0.4.12-6559e8?style=for-the-badge&logo=github"></a>
   <img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-0078D4?style=for-the-badge">
   <img alt="Portable" src="https://img.shields.io/badge/Edición-Portable-00a9b9?style=for-the-badge">
   <a href="https://paypal.me/edgarmrs"><img alt="Donar con PayPal" src="https://img.shields.io/badge/Donar-PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white"></a>
@@ -25,7 +25,15 @@ Todos tus juegos web, reunidos en un solo lugar. PLAYSTRAY es un launcher de vid
 
 ## Descargas
 
-**La primera distribución pública, v0.4.12 para Windows x64, está en preparación.** Los archivos oficiales estarán en [GitHub Releases](https://github.com/Many39/PLAYSTRAY/releases) una vez publicada y verificada la compilación.
+**PLAYSTRAY v0.4.12 ya está disponible para Windows x64 como versión preliminar.**
+
+[![Descargar PLAYSTRAY para Windows](https://img.shields.io/badge/Descargar_Windows-v0.4.12-6559e8?style=for-the-badge&logo=windows)](https://github.com/Many39/PLAYSTRAY/releases/download/v0.4.12/PLAYSTRAY_0.4.12_Portable.zip)
+
+| Archivo | Tamaño aproximado | Estado |
+| --- | --- | --- |
+| [PLAYSTRAY_0.4.12_Portable.zip](https://github.com/Many39/PLAYSTRAY/releases/download/v0.4.12/PLAYSTRAY_0.4.12_Portable.zip) | 503 MB | Versión preliminar · Portable x64 |
+
+[Notas de esta versión](https://github.com/Many39/PLAYSTRAY/releases/tag/v0.4.12) · [Todas las versiones](https://github.com/Many39/PLAYSTRAY/releases)
 
 Descarga el ZIP portable de los activos de la versión. El archivo automático de GitHub «Source code (zip)» contiene la documentación de este repositorio, no el launcher.
 
@@ -63,7 +71,7 @@ Cierra PLAYSTRAY, respalda la carpeta `NexoPlayData` que se encuentra junto al e
 Si una versión ofrece el archivo `SHA256SUMS.txt`, puedes comprobar el hash SHA-256 del ZIP descargado con PowerShell:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\PLAYSTRAY_Windows_x64_Portable.zip
+Get-FileHash -Algorithm SHA256 .\PLAYSTRAY_0.4.12_Portable.zip
 ```
 
 Sustituye el nombre del archivo por el de la descarga y compara el resultado con el valor publicado. Un hash verifica la integridad; no sustituye una firma digital.
