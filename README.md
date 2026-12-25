@@ -86,5 +86,4 @@ PLAYSTRAY continúa evolucionando. Si te gusta el launcher y quieres ayudar a qu
 
 Este repositorio contiene documentación pública de PLAYSTRAY. El programa es distribuido como un paquete portable en Releases. No es un repositorio de código fuente del launcher.
 
-PLAYSTRAY carga juegos alojados en sitios web externos y no incluye ROMs, instalaciones ni los ejecutables de videojuegos. Los juegos, sus marcas y sitios web pertenecen a sus respectivos titulares. La disponibilidad de cada servicio depende de su proveedor. No se afirma afiliación con los videojuegos ni se garantiza el funcionamiento de todos los sitios. Las compilaciones no se declaran firmadas digitalmente.
-
+PLAYSTRAY carga juegos alojados en sitios web externos y no incluye ROMs, instalaciones ni los ejecutables de videojuegos.
