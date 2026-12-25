@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/playstray-wordmark.png" alt="Logotipo oficial de PLAYSTRAY" width="570"></p>
+<p align="center"><img src="./assets/playstray-logo.webp" alt="Logotipo oficial de PLAYSTRAY" width="620"></p>
 
 <h1 align="center">PLAYSTRAY</h1>
 
